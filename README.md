@@ -1,21 +1,21 @@
 # Presentación de la Actividad: Desarrollo Básico de Aplicaciones Web con Spring Boot
 
-**Nombre del Estudiante:** [Josue Fischer]
-**Materia:** [Desorrolo de software web]
+**Nombre del Estudiante:** Josue Fischer
+**Materia:** Desorrolo de software web
 **Corte:** II Corte
-**Fecha:** [02/06/2026]
+**Fecha:** 02/06/2026
 
 ---
 
 ## 1. Enlace del Repositorio de GitHub
 
-[(https://github.com/josuefischery/SpringBootCRUDApp)]
+https://github.com/josuefischery/SpringBootCRUDApp
 
 ---
 
 ## 2. Enlace del Video de Sustentación
 
-[https://drive.google.com/drive/folders/1mcBasr7Q2Rzv81qcc03ZlHXltAYRc0Tq?usp=sharing]
+https://drive.google.com/drive/folders/1mcBasr7Q2Rzv81qcc03ZlHXltAYRc0Tq?usp=sharing
 
 ---
 
