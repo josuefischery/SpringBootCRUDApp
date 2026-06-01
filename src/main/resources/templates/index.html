@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+<head>
+    <meta charset="UTF-8">
+    <title>Inicio - Aplicación CRUD</title>
+    <style>
+        body { font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; background-color: #f4f7f6; margin: 0; padding: 20px; display: flex; justify-content: center; align-items: center; min-height: 100vh; }
+        .container { max-width: 600px; background: white; padding: 40px; border-radius: 8px; box-shadow: 0 4px 15px rgba(0,0,0,0.1); text-align: center; }
+        h1 { color: #333; margin-bottom: 10px; }
+        p { color: #666; margin-bottom: 30px; font-size: 1.1em; }
+        .nav-buttons { display: flex; gap: 20px; justify-content: center; flex-wrap: wrap; }
+        .btn { padding: 15px 30px; text-decoration: none; border-radius: 6px; color: white; font-size: 1.2em; font-weight: bold; transition: opacity 0.3s; }
+        .btn:hover { opacity: 0.9; }
+        .btn-users { background-color: #007bff; }
+        .btn-products { background-color: #17a2b8; }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>Bienvenido a la Aplicación CRUD</h1>
+        <p>Selecciona el módulo que deseas gestionar.</p>
+        <div class="nav-buttons">
+            <a th:href="@{/usuarios}" class="btn btn-users">Gestión de Usuarios</a>
+            <a th:href="@{/productos}" class="btn btn-products">Gestión de Productos</a>
+        </div>
+    </div>
+</body>
+</html>
