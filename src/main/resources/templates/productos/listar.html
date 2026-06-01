@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+<head>
+    <meta charset="UTF-8">
+    <title>Lista de Productos</title>
+    <style>
+        body { font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; background-color: #f4f7f6; margin: 0; padding: 20px; }
+        .container { max-width: 900px; margin: 0 auto; background: white; padding: 20px; border-radius: 8px; box-shadow: 0 4px 6px rgba(0,0,0,0.1); }
+        h1 { color: #333; text-align: center; }
+        table { width: 100%; border-collapse: collapse; margin-top: 20px; }
+        th, td { padding: 12px; text-align: left; border-bottom: 1px solid #ddd; }
+        th { background-color: #17a2b8; color: white; }
+        tr:hover { background-color: #f1f1f1; }
+        .btn { display: inline-block; padding: 8px 12px; text-decoration: none; border-radius: 4px; color: white; margin-right: 5px; }
+        .btn-primary { background-color: #28a745; margin-bottom: 15px; }
+        .btn-edit { background-color: #ffc107; color: #333; }
+        .btn-delete { background-color: #dc3545; }
+        .actions { text-align: center; }
+        .nav-link { display: block; margin-bottom: 20px; color: #007bff; text-decoration: none; }
+        .nav-link:hover { text-decoration: underline; }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <a href="/" class="nav-link">← Volver al Inicio</a>
+        <h1>Gestión de Productos</h1>
+        <a th:href="@{/productos/nuevo}" class="btn btn-primary">Nuevo Producto</a>
+        
+        <table>
+            <thead>
+                <tr>
+                    <th>ID</th>
+                    <th>Nombre</th>
+                    <th>Descripción</th>
+                    <th>Precio</th>
+                    <th>Stock</th>
+                    <th class="actions">Acciones</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr th:each="producto : ${productos}">
+                    <td th:text="${producto.id}">1</td>
+                    <td th:text="${producto.nombre}">Laptop</td>
+                    <td th:text="${producto.descripcion}">Laptop 16GB RAM</td>
+                    <td th:text="'$' + ${producto.precio}">$1000</td>
+                    <td th:text="${producto.stock}">10</td>
+                    <td class="actions">
+                        <a th:href="@{/productos/editar/{id}(id=${producto.id})}" class="btn btn-edit">Editar</a>
+                        <a th:href="@{/productos/eliminar/{id}(id=${producto.id})}" class="btn btn-delete" onclick="return confirm('¿Estás seguro de eliminar este producto?');">Eliminar</a>
+                    </td>
+                </tr>
+            </tbody>
+        </table>
+    </div>
+</body>
+</html>
